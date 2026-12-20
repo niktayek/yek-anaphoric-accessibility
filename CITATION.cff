@@ -3,8 +3,8 @@ message: "If you use these materials, please cite the paper listed under preferr
 type: dataset
 title: "Persian ye(k) and English indefinite this: object-anaphoric accessibility stimuli, scores and code"
 authors:
-  - family-names: Safakar
-    given-names: Nikta Yekrang
+  - family-names: Yekrang Safakar
+    given-names: Nikta
     affiliation: "Humboldt-Universität zu Berlin; Leibniz-Zentrum Allgemeine Sprachwissenschaft (ZAS)"
   - family-names: Padó
     given-names: Sebastian
@@ -23,8 +23,8 @@ preferred-citation:
   type: conference-paper
   title: "Testing Language Model Sensitivity to Object-Anaphoric Accessibility: Persian ye(k) and English indefinite this"
   authors:
-    - family-names: Safakar
-      given-names: Nikta Yekrang
+    - family-names: Safakar Yekrang
+      given-names: Nikta
     - family-names: Padó
       given-names: Sebastian
   collection-title: "Proceedings of the 6th Workshop on Multilingual Representation Learning (MRL 2026)"
